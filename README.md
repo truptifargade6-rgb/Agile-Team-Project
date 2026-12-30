@@ -1,7 +1,5 @@
 # Agile-Team-Project
 Mini project for Agile practical
-# Agile-Team-Project
-Mini project for Agile practical
 # Student Activity Management System
 ## Project Description
 This project is developed as part of an Agile practical assignment
